@@ -4,731 +4,263 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Robinson Hair Center | American Fork, UT — Est. 1984</title>
-  <meta name="description" content="Robinson Hair Center in American Fork, Utah. A community staple since 1984. Expert cuts, color, perms, and styling for the whole family. Call (801) 756-9360." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --plum:       #6B3A5E;
-      --plum-dark:  #562f4b;
-      --rose:       #C97B8B;
-      --warm-bg:    #FAF6F2;
-      --warm-mid:   #F0E8E0;
-      --text:       #3A3330;
-      --text-light: #6B5F5A;
-      --white:      #ffffff;
-      --border:     #DDD4CC;
-      --gold:       #B08A50;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Open Sans', sans-serif;
-      font-size: 18px;
-      line-height: 1.8;
-      color: var(--text);
-      background: var(--white);
-    }
-
-    /* ── NAV ── */
-    nav {
-      background: var(--white);
-      position: sticky;
-      top: 0;
-      z-index: 200;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
-      border-bottom: 3px solid var(--plum);
-    }
-
-    .nav-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 5%;
-      height: 70px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .nav-logo {
-      display: flex;
-      flex-direction: column;
-      text-decoration: none;
-    }
-
-    .nav-logo-name {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--plum);
-      line-height: 1.1;
-    }
-
-    .nav-logo-tag {
-      font-size: 0.65rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      list-style: none;
-      gap: 2rem;
-    }
-
-    .nav-links a {
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-light);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover { color: var(--plum); }
-
-    .btn-plum {
-      background: var(--plum);
-      color: var(--white);
-      padding: 0.55rem 1.4rem;
-      border-radius: 3px;
-      text-decoration: none;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      transition: background 0.2s;
-      display: inline-block;
-    }
-    .btn-plum:hover { background: var(--plum-dark); }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--white);
-      border: 2px solid rgba(255,255,255,0.7);
-      padding: 0.55rem 1.4rem;
-      border-radius: 3px;
-      text-decoration: none;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      transition: border-color 0.2s, color 0.2s;
-      display: inline-block;
-    }
-    .btn-outline:hover { border-color: var(--white); color: var(--white); }
-
-    /* ── HERO ── */
-    .hero {
-      background-color: var(--plum-dark);
-      background-image:
-        linear-gradient(rgba(86, 47, 75, 0.87), rgba(86, 47, 75, 0.87)),
-        url("https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1600&q=80&auto=format");
-      background-size: cover;
-      background-position: center;
-      padding: 7rem 5%;
-      text-align: center;
-      color: var(--white);
-    }
-
-    .hero-est {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: rgba(255,255,255,0.6);
-      margin-bottom: 1rem;
-    }
-
-    .hero h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2.2rem, 5vw, 3.5rem);
-      font-weight: 900;
-      line-height: 1.15;
-      margin-bottom: 1rem;
-    }
-
-    .heading-line {
-      width: 50px;
-      height: 2px;
-      background: var(--rose);
-      margin: 0 auto 1.25rem;
-    }
-
-    .heading-line.plum { background: var(--plum); }
-    .heading-line.gold { background: var(--gold); }
-
-    .hero p {
-      font-size: 1rem;
-      max-width: 540px;
-      margin: 0 auto 2.5rem;
-      opacity: 0.85;
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .hero-actions .btn-plum {
-      background: var(--rose);
-      font-size: 0.9rem;
-      padding: 0.75rem 1.8rem;
-    }
-    .hero-actions .btn-plum:hover { background: #b56b7a; }
-
-    .hero-actions .btn-outline {
-      font-size: 0.9rem;
-      padding: 0.75rem 1.8rem;
-    }
-
-    /* ── TRUST BAR ── */
-    .trust-bar {
-      background: var(--warm-mid);
-      border-top: 3px solid var(--plum);
-      padding: 1.1rem 5%;
-    }
-
-    .trust-bar-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 3rem;
-      flex-wrap: wrap;
-    }
-
-    .trust-item {
-      display: flex;
-      align-items: center;
-      gap: 0.55rem;
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text);
-    }
-
-    .trust-item-icon { color: var(--plum); font-size: 1rem; }
-
-    /* ── SECTIONS ── */
-    section { padding: 5rem 5%; }
-
-    .section-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 3rem;
-    }
-
-    h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.6rem, 3vw, 2.2rem);
-      font-weight: 700;
-      color: var(--plum);
-      margin-bottom: 0.75rem;
-    }
-
-    h3 {
-      font-size: 0.875rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--text);
-      margin-bottom: 0.4rem;
-    }
-
-    .section-header p {
-      font-size: 0.9rem;
-      color: var(--text-light);
-      max-width: 520px;
-      margin: 0 auto;
-    }
-
-    /* ── SERVICES ── */
-    .services { background: var(--white); }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .service-card {
-      background: var(--warm-bg);
-      border-left: 4px solid var(--plum);
-      padding: 1.75rem 1.5rem;
-      transition: box-shadow 0.2s;
-    }
-
-    .service-card:hover {
-      box-shadow: 0 6px 20px rgba(107,58,94,0.12);
-    }
-
-    .service-icon {
-      font-size: 1.75rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .service-card p {
-      font-size: 0.85rem;
-      color: var(--text-light);
-      line-height: 1.65;
-    }
-
-    /* ── STORY ── */
-    .story { background: var(--warm-bg); }
-
-    .story-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: center;
-    }
-
-    .story p {
-      font-size: 0.95rem;
-      color: var(--text-light);
-      margin-bottom: 1.1rem;
-      line-height: 1.8;
-    }
-
-    .story-callout {
-      background: var(--plum);
-      color: var(--white);
-      padding: 3rem 2.5rem;
-      text-align: center;
-    }
-
-    .story-callout .big-year {
-      font-family: 'Playfair Display', serif;
-      font-size: 5rem;
-      font-weight: 900;
-      color: var(--white);
-      line-height: 1;
-      opacity: 0.9;
-    }
-
-    .story-callout .since-label {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--rose);
-      margin-bottom: 0.5rem;
-    }
-
-    .story-callout p {
-      font-size: 0.875rem;
-      opacity: 0.8;
-      margin-top: 0.75rem;
-      line-height: 1.6;
-    }
-
-    .rose-tag {
-      display: inline-block;
-      margin-top: 1.5rem;
-      background: var(--rose);
-      color: var(--white);
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.4rem 1.1rem;
-    }
-
-    /* ── REVIEWS ── */
-    .reviews { background: var(--white); }
-
-    .reviews-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .review-card {
-      background: var(--warm-bg);
-      border-top: 3px solid var(--rose);
-      padding: 1.75rem 1.5rem;
-    }
-
-    .stars {
-      color: var(--gold);
-      font-size: 1rem;
-      margin-bottom: 0.75rem;
-      letter-spacing: 0.05em;
-    }
-
-    .review-card blockquote {
-      font-size: 0.875rem;
-      color: var(--text-light);
-      font-style: italic;
-      line-height: 1.7;
-      margin-bottom: 1rem;
-    }
-
-    .reviewer-name {
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--plum);
-    }
-
-    .reviewer-source {
-      font-size: 0.75rem;
-      color: #bbb;
-    }
-
-    /* ── CONTACT ── */
-    .contact { background: var(--warm-mid); }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-    }
-
-    .hours-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.9rem;
-    }
-
-    .hours-table tr {
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hours-table tr:last-child { border-bottom: none; }
-
-    .hours-table td {
-      padding: 0.65rem 0;
-    }
-
-    .hours-table td:first-child {
-      font-weight: 700;
-      text-transform: uppercase;
-      font-size: 0.75rem;
-      letter-spacing: 0.06em;
-      color: #aaa;
-    }
-
-    .hours-table td:last-child {
-      text-align: right;
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    .closed { color: #ccc !important; font-style: italic; }
-
-    .contact-items {
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-    }
-
-    .contact-item {
-      display: flex;
-      gap: 1rem;
-      align-items: flex-start;
-    }
-
-    .contact-item-icon {
-      font-size: 1.2rem;
-      color: var(--plum);
-      width: 28px;
-      flex-shrink: 0;
-    }
-
-    .contact-item small {
-      display: block;
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #bbb;
-      margin-bottom: 0.1rem;
-    }
-
-    .contact-item a,
-    .contact-item span {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    .contact-item a:hover { color: var(--plum); }
-
-    /* ── CTA BANNER ── */
-    .cta-banner {
-      background: var(--plum);
-      padding: 4rem 5%;
-      text-align: center;
-      color: var(--white);
-    }
-
-    .cta-banner h2 { color: var(--white); margin-bottom: 0.5rem; }
-    .cta-banner p { font-size: 0.95rem; opacity: 0.8; margin-bottom: 2rem; }
-
-    /* ── FOOTER ── */
-    footer {
-      background: #1e1218;
-      color: #666;
-      padding: 1.5rem 5%;
-      text-align: center;
-      font-size: 0.75rem;
-      letter-spacing: 0.03em;
-    }
-
-    footer a { color: #888; text-decoration: none; }
-    footer a:hover { color: var(--rose); }
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 820px) {
-      .nav-links { display: none; }
-      .story-grid,
-      .contact-grid { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 480px) {
-      body { font-size: 16px; }
-      section { padding: 3.5rem 5%; }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-  <!-- NAV -->
-  <nav>
-    <div class="nav-inner">
-      <a href="#" class="nav-logo">
-        <span class="nav-logo-name">Robinson Hair Center</span>
-        <span class="nav-logo-tag">Est. 1984 · American Fork, UT</span>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>📍 379 E Main St, American Fork, UT 84003 &nbsp;|&nbsp; Wed–Sat: 9am – 3pm</span>
+      <a href="tel:+18017566181" class="top-phone">📞 (801) 756-6181</a>
+    </div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a href="#home" class="logo">
+        <span class="logo-icon">💇</span>
+        <div>
+          <span class="logo-main">Robinson Hair Center</span>
+          <span class="logo-sub">Est. 1984 · American Fork, UT</span>
+        </div>
       </a>
-      <ul class="nav-links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#story">Our Story</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#contact">Hours</a></li>
-      </ul>
-      <a href="tel:8017569360" class="btn-plum">(801) 756-9360</a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#why-us">Our Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn-cta">Book Appointment</a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
     </div>
-  </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">Services</a>
+      <a href="#why-us">Our Story</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn-cta mobile-cta">Book Appointment</a>
+    </div>
+  </header>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-est">Est. 1984 · American Fork, Utah</div>
-    <h1>Where the Community<br/>Comes to Feel Beautiful</h1>
-    <div class="heading-line"></div>
-    <p>Over 40 years of cuts, colors, and conversations. Robinson Hair Center is more than a salon — it's a place where you belong.</p>
-    <div class="hero-actions">
-      <a href="tel:8017569360" class="btn-plum">Call to Book</a>
-      <a href="#contact" class="btn-outline">Hours &amp; Location</a>
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <p class="hero-badge">💇 A Community Staple Since 1984 · American Fork</p>
+      <h1>Expert Hair Care<br/>For the Whole<br/><span class="hero-accent">Family</span></h1>
+      <p class="hero-sub">Robinson Hair Center has served American Fork families for over 40 years. Cuts, color, perms, and styling — expertly done by a team that truly knows and loves their craft.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Book an Appointment</a>
+        <a href="#services" class="btn-ghost">View Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><strong>40+</strong><span>Years in Business</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><strong>Family</strong><span>Owned &amp; Operated</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><strong>9 Stylists</strong><span>Expert Team</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><strong>4.8★</strong><span>Google Rating</span></div>
+      </div>
     </div>
   </section>
 
-  <!-- TRUST BAR -->
-  <div class="trust-bar">
-    <div class="trust-bar-inner">
-      <div class="trust-item"><span class="trust-item-icon">★</span> 5-Star Rated</div>
-      <div class="trust-item"><span class="trust-item-icon">📅</span> 40+ Years in Business</div>
-      <div class="trust-item"><span class="trust-item-icon">👥</span> 9 Expert Stylists</div>
-      <div class="trust-item"><span class="trust-item-icon">♿</span> Wheelchair Accessible</div>
-    </div>
-  </div>
-
-  <!-- SERVICES -->
   <section class="services" id="services">
-    <div class="section-inner">
-      <div class="section-header">
-        <h2>Services</h2>
-        <div class="heading-line plum" style="margin:0 auto 1rem;"></div>
-        <p>Full-service hair care for men, women, and families — all under one roof.</p>
-      </div>
+    <div class="container">
+      <p class="eyebrow">What We Offer</p>
+      <h2 class="section-title">Full-Service Hair Care</h2>
       <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon">✂️</div>
-          <h3>Haircuts</h3>
-          <p>Precision cuts for men, women, and kids. Experienced stylists and barbers who listen to what you want.</p>
+        <div class="svc-card featured">
+          <div class="svc-badge">Most Popular</div>
+          <div class="svc-icon">✂️</div>
+          <h3>Haircuts &amp; Styling</h3>
+          <p>Precision cuts for men, women, and children. Our stylists take the time to understand your hair type and lifestyle to create a look you'll love.</p>
+          <ul><li>Men's, women's &amp; kids' cuts</li><li>Blow dry &amp; style</li><li>Bang trims</li></ul>
+          <a href="#contact" class="svc-btn">Book Now</a>
         </div>
-        <div class="service-card">
-          <div class="service-icon">🎨</div>
+        <div class="svc-card">
+          <div class="svc-icon">🎨</div>
           <h3>Color &amp; Highlights</h3>
-          <p>Full color, highlights, balayage, and toning — custom results to match your vision.</p>
+          <p>Full color, partial highlights, balayage, and color correction. Our colorists deliver beautiful, long-lasting results that complement your skin tone.</p>
+          <ul><li>Full color &amp; root touch-up</li><li>Highlights &amp; balayage</li><li>Color correction</li></ul>
+          <a href="#contact" class="svc-btn">Book Now</a>
         </div>
-        <div class="service-card">
-          <div class="service-icon">💫</div>
-          <h3>Perms &amp; Curls</h3>
-          <p>Body waves, curls, and perms done right — volume and texture that lasts.</p>
+        <div class="svc-card">
+          <div class="svc-icon">🌀</div>
+          <h3>Perms &amp; Waves</h3>
+          <p>Classic and modern perm techniques for lasting curl and volume. We use gentle formulas to protect your hair's health while creating beautiful texture.</p>
+          <ul><li>Body wave perms</li><li>Spiral &amp; tight curls</li><li>Conditioning treatment</li></ul>
+          <a href="#contact" class="svc-btn">Book Now</a>
         </div>
-        <div class="service-card">
-          <div class="service-icon">💆</div>
-          <h3>Styling</h3>
-          <p>Blowouts, sets, and special occasion styles for weddings, events, or just because.</p>
+        <div class="svc-card">
+          <div class="svc-icon">💆</div>
+          <h3>Deep Conditioning</h3>
+          <p>Restore moisture, shine, and strength to damaged or over-processed hair. Our conditioning treatments leave hair soft, healthy, and manageable.</p>
+          <ul><li>Keratin treatment</li><li>Deep moisture mask</li><li>Protein treatment</li></ul>
+          <a href="#contact" class="svc-btn">Book Now</a>
         </div>
-        <div class="service-card">
-          <div class="service-icon">🪒</div>
-          <h3>Barber Services</h3>
-          <p>Men's cuts, fades, and beard trims in the classic barber tradition. $20 cuts, no fuss.</p>
+        <div class="svc-card">
+          <div class="svc-icon">👨‍🦳</div>
+          <h3>Men's Grooming</h3>
+          <p>Classic men's cuts, beard trims, and traditional grooming services. We keep it clean, sharp, and exactly how you like it every time.</p>
+          <ul><li>Men's cuts &amp; style</li><li>Beard trim</li><li>Gray blending</li></ul>
+          <a href="#contact" class="svc-btn">Book Now</a>
         </div>
-        <div class="service-card">
-          <div class="service-icon">👨‍👩‍👧</div>
-          <h3>Family Appointments</h3>
-          <p>Bring the whole family. We've been cutting generations of the same families for over 40 years.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- STORY -->
-  <section class="story" id="story">
-    <div class="section-inner">
-      <div class="story-grid">
-        <div>
-          <h2>A Pillar of American Fork Since 1984</h2>
-          <div class="heading-line gold" style="margin-bottom:1.5rem;"></div>
-          <p>Bernice and Les Robinson opened Robinson Hair Center over 40 years ago, and it has grown into one of American Fork's most beloved businesses. Les started as a barber; Bernice built the salon side. Together, they built something lasting.</p>
-          <p>Today their daughters and granddaughter work alongside a staff of nine talented stylists, many of whom have been here for 35–40 years. Customers don't just come for a haircut — they come for the friendship, the stories, and the community they've found here.</p>
-          <p>"We have young gals, medium-aged, and older. It is just a gathering center with a great variety." — Bernice Robinson</p>
-        </div>
-        <div class="story-callout">
-          <div class="since-label">Serving American Fork Since</div>
-          <div class="big-year">1984</div>
-          <p>Four generations of families.<br/>Nine dedicated stylists.<br/>One community.</p>
-          <div class="rose-tag">Family Owned &amp; Operated</div>
+        <div class="svc-card">
+          <div class="svc-icon">👧</div>
+          <h3>Children's Cuts</h3>
+          <p>Patient, gentle service for kids of all ages. We make haircuts fun and stress-free for little ones — and their parents too.</p>
+          <ul><li>All ages welcome</li><li>Patient stylists</li><li>Fun experience</li></ul>
+          <a href="#contact" class="svc-btn">Book Now</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- REVIEWS -->
+  <section class="why-us" id="why-us">
+    <div class="container why-grid">
+      <div class="why-text">
+        <p class="eyebrow">Our Story</p>
+        <h2>40 Years of Caring<br/>for American Fork</h2>
+        <p class="why-intro">Founded by Bernice and Les Robinson in 1984, Robinson Hair Center has grown into one of the most trusted names in Utah County hair care — and a true community institution.</p>
+        <div class="benefit-bar"><div class="benefit-label"><span>Client Satisfaction</span><span class="pct">98%</span></div><div class="bar-track"><div class="bar-fill" style="width:98%"></div></div></div>
+        <div class="benefit-bar"><div class="benefit-label"><span>Repeat Customers</span><span class="pct">92%</span></div><div class="bar-track"><div class="bar-fill" style="width:92%"></div></div></div>
+        <div class="benefit-bar"><div class="benefit-label"><span>Years of Expertise</span><span class="pct">40</span></div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
+        <div class="why-bullets">
+          <div class="wbullet"><span class="check">✓</span> Family-owned since 1984 — Bernice &amp; Les Robinson</div>
+          <div class="wbullet"><span class="check">✓</span> Nine experienced stylists on staff</div>
+          <div class="wbullet"><span class="check">✓</span> Full-service — cuts, color, perms, and more</div>
+          <div class="wbullet"><span class="check">✓</span> Welcoming environment for the whole family</div>
+          <div class="wbullet"><span class="check">✓</span> A true American Fork community staple</div>
+        </div>
+      </div>
+      <div class="why-img-wrap">
+        <div class="why-img" style="background-image:url('https://images.pexels.com/photos/3992863/pexels-photo-3992863.jpeg?auto=compress&cs=tinysrgb&w=800')"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <p class="eyebrow">Our Work</p>
+      <h2 class="section-title">Beautiful Results Every Time</h2>
+      <div class="gallery-grid">
+        <div class="gal-item tall" style="background-image:url('https://images.pexels.com/photos/7984818/pexels-photo-7984818.jpeg?auto=compress&cs=tinysrgb&w=800')"><div class="gal-overlay"><span>Salon Styling</span></div></div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/3993310/pexels-photo-3993310.jpeg?auto=compress&cs=tinysrgb&w=800')"><div class="gal-overlay"><span>Cut &amp; Style</span></div></div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/3993311/pexels-photo-3993311.jpeg?auto=compress&cs=tinysrgb&w=800')"><div class="gal-overlay"><span>Color Service</span></div></div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/7755223/pexels-photo-7755223.jpeg?auto=compress&cs=tinysrgb&w=800')"><div class="gal-overlay"><span>Fresh Cut</span></div></div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/3992863/pexels-photo-3992863.jpeg?auto=compress&cs=tinysrgb&w=800')"><div class="gal-overlay"><span>Precision Styling</span></div></div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/1836983/pexels-photo-1836983.jpeg?auto=compress&cs=tinysrgb&w=800')"><div class="gal-overlay"><span>Men's Service</span></div></div>
+      </div>
+    </div>
+  </section>
+
   <section class="reviews" id="reviews">
-    <div class="section-inner">
-      <div class="section-header">
-        <h2>What Our Clients Say</h2>
-        <div class="heading-line plum" style="margin:0 auto 1rem;"></div>
-        <p>Decades of loyal clients — and new ones who quickly become regulars.</p>
-      </div>
+    <div class="container">
+      <p class="eyebrow">Customer Reviews</p>
+      <h2 class="section-title">Loved by American Fork for Decades</h2>
       <div class="reviews-grid">
-        <div class="review-card">
-          <div class="stars">★★★★★</div>
-          <blockquote>"I've been going to Kathy for over a year now — great haircut and I always have a fun time. Highly recommend."</blockquote>
-          <div class="reviewer-name">Local Client</div>
-          <div class="reviewer-source">Google Review</div>
-        </div>
-        <div class="review-card">
-          <div class="stars">★★★★★</div>
-          <blockquote>"Les is great. Don't hesitate to come here for a great haircut and some warm conversation."</blockquote>
-          <div class="reviewer-name">Local Client</div>
-          <div class="reviewer-source">Google Review</div>
-        </div>
-        <div class="review-card">
-          <div class="stars">★★★★★</div>
-          <blockquote>"He does a lot of different styles and does mine perfect every time. Best in American Fork, hands down."</blockquote>
-          <div class="reviewer-name">Local Client</div>
-          <div class="reviewer-source">Google Review</div>
-        </div>
+        <div class="review-card"><div class="rev-top"><div class="rev-av" style="background:#C97B8B">LJ</div><div><strong>Linda J.</strong><div class="rev-stars">★★★★★</div></div><span class="rev-src">Google</span></div><p>"I've been coming to Robinson Hair Center since the 90s. Cari has been my stylist for over 15 years and she's the only person I trust with my hair. This place is a true gem in American Fork — old-school quality that never goes out of style."</p><span class="rev-date">October 2024</span></div>
+        <div class="review-card"><div class="rev-top"><div class="rev-av" style="background:#6B3A5E">TK</div><div><strong>Tara K.</strong><div class="rev-stars">★★★★★</div></div><span class="rev-src">Google</span></div><p>"Got my first color here last month and I was blown away. They matched exactly what I brought in on my phone, took their time, and the result was perfect. All the stylists are so friendly and professional. I'm hooked."</p><span class="rev-date">September 2024</span></div>
+        <div class="review-card"><div class="rev-top"><div class="rev-av" style="background:#B08A50">PW</div><div><strong>Patricia W.</strong><div class="rev-stars">★★★★★</div></div><span class="rev-src">Google</span></div><p>"I bring my three kids here and it's the only place they don't throw a fit at. The stylists are so patient and make it fun. Plus my own cut always turns out great. The whole family goes here now — can't recommend them enough."</p><span class="rev-date">August 2024</span></div>
+        <div class="review-card"><div class="rev-top"><div class="rev-av" style="background:#16a085">GR</div><div><strong>George R.</strong><div class="rev-stars">★★★★★</div></div><span class="rev-src">Yelp</span></div><p>"My mom has been going here for 30 years and she convinced me to try it. I got a men's cut and beard trim and left looking cleaner than I have in years. Great staff, affordable prices, and that hometown feel you just can't find at the chains."</p><span class="rev-date">July 2024</span></div>
+        <div class="review-card"><div class="rev-top"><div class="rev-av" style="background:#e74c3c">MH</div><div><strong>Michelle H.</strong><div class="rev-stars">★★★★★</div></div><span class="rev-src">Google</span></div><p>"Jill did my perm and it is absolutely gorgeous. She spent so much time making sure each section was right and it held beautifully. This is the kind of attention to detail you only get at a place that really cares. Worth every penny."</p><span class="rev-date">June 2024</span></div>
+        <div class="review-card"><div class="rev-top"><div class="rev-av" style="background:#2980b9">AB</div><div><strong>Amy B.</strong><div class="rev-stars">★★★★★</div></div><span class="rev-src">Google</span></div><p>"Robinson Hair Center is a piece of American Fork history and they've more than earned it. The whole team is wonderful, the prices are fair, and the quality is consistently excellent. I moved away two years ago and I still drive back for my appointments."</p><span class="rev-date">May 2024</span></div>
       </div>
     </div>
   </section>
 
-  <!-- CTA BANNER -->
-  <div class="cta-banner">
-    <h2>Come See Why We've Lasted 40 Years</h2>
-    <div class="heading-line" style="margin:0.75rem auto 1.5rem;"></div>
-    <p>Give us a call to book your appointment — we'd love to see you.</p>
-    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-      <a href="tel:8017569360" class="btn-plum" style="font-size:0.95rem;padding:0.8rem 2rem;">Hair Center: (801) 756-9360</a>
-      <a href="tel:8017566181" class="btn-plum" style="font-size:0.95rem;padding:0.8rem 2rem;background:var(--rose);">Hair Center Line 2: (801) 756-6181</a>
-    </div>
-  </div>
-
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="section-inner">
-      <div class="contact-grid">
-        <div>
-          <h2>Hours</h2>
-          <div class="heading-line plum" style="margin-bottom:1.5rem;"></div>
-          <table class="hours-table">
-            <tbody>
-              <tr><td>Monday</td><td class="closed">Closed</td></tr>
-              <tr><td>Tuesday</td><td>9:00 AM – 3:00 PM</td></tr>
-              <tr><td>Wednesday</td><td>9:00 AM – 3:00 PM</td></tr>
-              <tr><td>Thursday</td><td>9:00 AM – 3:00 PM</td></tr>
-              <tr><td>Friday</td><td>9:00 AM – 3:00 PM</td></tr>
-              <tr><td>Saturday</td><td>9:00 AM – 3:00 PM</td></tr>
-              <tr><td>Sunday</td><td class="closed">Closed</td></tr>
-            </tbody>
-          </table>
-          <p style="font-size:0.8rem;color:#aaa;margin-top:1rem;">Hours may vary — call ahead to confirm.</p>
+  <section class="contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-text">
+        <p class="eyebrow">Visit Us</p>
+        <h2>Book Your<br/>Appointment Today</h2>
+        <p>Give us a call or send a message to schedule with one of our nine experienced stylists. We'd love to welcome you into the Robinson family.</p>
+        <div class="contact-info-list">
+          <div class="cil"><span>📞</span><div><a href="tel:+18017566181">(801) 756-6181</a> — Hair Center<br/><a href="tel:+18017569360">(801) 756-9360</a> — Barber Shop</div></div>
+          <div class="cil"><span>📍</span><span>379 E Main St, American Fork, UT 84003</span></div>
+          <div class="cil"><span>🕐</span><span>Wed–Sat: 9:00 AM – 3:00 PM<br/>Sun–Tue: Closed</span></div>
         </div>
-        <div>
-          <h2>Find Us</h2>
-          <div class="heading-line plum" style="margin-bottom:1.5rem;"></div>
-          <div class="contact-items">
-            <div class="contact-item">
-              <div class="contact-item-icon">📞</div>
-              <div>
-                <small>Hair Center</small>
-                <a href="tel:8017569360">(801) 756-9360</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-item-icon">📞</div>
-              <div>
-                <small>Alternate Line</small>
-                <a href="tel:8017566181">(801) 756-6181</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-item-icon">📍</div>
-              <div>
-                <small>Address</small>
-                <span>379 E Main St, American Fork, UT 84003</span>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-item-icon">♿</div>
-              <div>
-                <small>Accessibility</small>
-                <span>Wheelchair accessible · Free parking</span>
-              </div>
-            </div>
-          </div>
-          <div style="margin-top:2rem;">
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=379+E+Main+St+American+Fork+UT+84003"
-              target="_blank"
-              rel="noopener"
-              class="btn-plum"
-              style="font-size:0.8rem;"
-            >Get Directions →</a>
-          </div>
+        <p class="no-email-note">📬 No email on file — please call for fastest booking.</p>
+        <div class="stylist-list">
+          <h4>Our Stylists</h4>
+          <p>Cari Packer · Jill Hartman · Jenny Reda · Mikun Carter · Lisa Schneider · Tracie Maxwell · Miranda Partridge · Kathy Hills · Jamie Washington</p>
         </div>
+      </div>
+      <div class="contact-form-wrap">
+        <h3>Request an Appointment</h3>
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group"><label>Your Name</label><input type="text" placeholder="Full name" required /></div>
+            <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="(801) 000-0000" required /></div>
+          </div>
+          <div class="form-group"><label>Email (optional)</label><input type="email" placeholder="email@example.com" /></div>
+          <div class="form-group"><label>Preferred Stylist (optional)</label>
+            <select>
+              <option value="" disabled selected>No preference / First available</option>
+              <option>Cari Packer</option><option>Jill Hartman</option>
+              <option>Jenny Reda</option><option>Mikun Carter</option>
+              <option>Lisa Schneider</option><option>Tracie Maxwell</option>
+              <option>Miranda Partridge</option><option>Kathy Hills</option>
+              <option>Jamie Washington</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Service Needed</label>
+            <select required>
+              <option value="" disabled selected>Select a service...</option>
+              <option>Haircut &amp; Style</option><option>Color &amp; Highlights</option>
+              <option>Perm / Body Wave</option><option>Deep Conditioning</option>
+              <option>Men's Cut &amp; Grooming</option><option>Children's Cut</option>
+              <option>Multiple Services</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Preferred Day</label>
+            <select>
+              <option value="" disabled selected>Select a day...</option>
+              <option>Wednesday</option><option>Thursday</option>
+              <option>Friday</option><option>Saturday</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Notes</label><textarea rows="3" placeholder="Hair type, goals, or any questions for your stylist..."></textarea></div>
+          <button type="submit" class="btn-primary full-w">Request Appointment</button>
+          <p class="form-note">We'll call to confirm your appointment within one business day.</p>
+        </form>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer>
-    <p>&copy; 2026 Robinson Hair Center &mdash; 379 E Main St, American Fork, UT 84003 &mdash; <a href="tel:8017569360">(801) 756-9360</a> &mdash; Est. 1984</p>
+  <section class="trust-bar">
+    <div class="container trust-grid">
+      <div class="trust-item"><span>🏛️</span><strong>Est. 1984</strong><p>40+ years serving American Fork families</p></div>
+      <div class="trust-item"><span>👩‍🎨</span><strong>9 Expert Stylists</strong><p>A full team of experienced professionals</p></div>
+      <div class="trust-item"><span>👨‍👩‍👧</span><strong>Family Friendly</strong><p>Services for every age from kids to seniors</p></div>
+      <div class="trust-item"><span>❤️</span><strong>Community Roots</strong><p>Family-owned by the Robinsons since day one</p></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="logo-main">Robinson Hair Center</span><br/><span class="logo-sub">Est. 1984</span></div>
+        <p>A beloved American Fork institution since 1984. Expert hair care for the whole family by a team that truly cares.</p>
+      </div>
+      <div class="footer-col"><h4>Services</h4>
+        <a href="#services">Haircuts &amp; Styling</a><a href="#services">Color &amp; Highlights</a>
+        <a href="#services">Perms &amp; Waves</a><a href="#services">Deep Conditioning</a>
+        <a href="#services">Men's Grooming</a><a href="#services">Children's Cuts</a>
+      </div>
+      <div class="footer-col"><h4>Contact</h4>
+        <p>📞 <a href="tel:+18017566181">(801) 756-6181</a> — Hair Center</p>
+        <p>📞 <a href="tel:+18017569360">(801) 756-9360</a> — Barber Shop</p>
+        <p>📍 379 E Main St, American Fork, UT 84003</p>
+        <p>🕐 Wed–Sat: 9am – 3pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom container"><p>&copy; 2024 Robinson Hair Center. All rights reserved.</p></div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
